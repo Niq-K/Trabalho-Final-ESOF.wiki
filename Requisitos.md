@@ -20,5 +20,5 @@ Usuário Aluno poderia:
 8.  Confirmar Presença do RU;
     - **Não entregue e não validada.**
 
-## Sobre os Requisitos não funcionais
-Das histórias descritas, não apresentam requisitos não funcionais.
+## Sobre os Requisitos
+Das histórias descritas, não apresentam requisitos não funcionais, e os requisitos funcionais são: O Login do aluno, consulta de notas e faltas, entrega e consulta de tarefas de matérias, consulta dos horários do intercampi, acesso e utilização do email, acesso às datas do calendário acadêmico, acesso ao cardápio e confirmação de presença no Restaurante Universitário.
