@@ -29,3 +29,18 @@ Nessa secção é apresentada algumas propriedades e princípios adotados. Sendo
 ![image](https://user-images.githubusercontent.com/98713470/184279069-c19d5f20-19d6-4ff8-8e47-7cb819f1441c.png)
 
 (Figura 4 - Exemplo de código da Activity Login)
+
+## Métricas
+Dados das métricas retiradas do códigos.
+
+* Métricas de Complexidade das Classes
+
+![image](https://user-images.githubusercontent.com/98713470/184284796-857008b2-af5d-4437-a624-afe1ae572b0b.png)
+
+* Métricas de Dependência das Classes
+
+![image](https://user-images.githubusercontent.com/98713470/184284934-584e4dd7-e6fe-4c16-b078-69bc81e65fd8.png)
+
+* Métricas de Tamanho das Classes
+
+![image](https://user-images.githubusercontent.com/98713470/184285027-238e42c3-aadb-496a-9fd2-e3a0df0e188f.png)
