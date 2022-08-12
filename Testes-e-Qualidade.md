@@ -1,0 +1,1 @@
+Devido ao desenvolvimento não ter sido totalmente concluido não foram realizados testes. Contudo houveram aplicações do protótipo em um dispositivo durante seu desenvolvimento.
