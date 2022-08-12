@@ -37,10 +37,16 @@ Dados das métricas retiradas do códigos.
 
 ![image](https://user-images.githubusercontent.com/98713470/184284796-857008b2-af5d-4437-a624-afe1ae572b0b.png)
 
+Aqui podemos visualizar a complexidade cíclica das classes entre si.
+
 * Métricas de Dependência das Classes
 
 ![image](https://user-images.githubusercontent.com/98713470/184284934-584e4dd7-e6fe-4c16-b078-69bc81e65fd8.png)
 
+Nessa figura apresenta-se a dependência das classes.
+
 * Métricas de Tamanho das Classes
 
 ![image](https://user-images.githubusercontent.com/98713470/184285027-238e42c3-aadb-496a-9fd2-e3a0df0e188f.png)
+
+E por fim o tamanho das classes.
