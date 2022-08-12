@@ -16,7 +16,7 @@ Usuário Aluno poderia:
 6.  Acessar Calendário Acadêmico;
     - **Não entregue.**
 7.  Acessar Cardápio do RU;
-    - **Entregue e validada.**
+    - **Não entregue.**
 8.  Confirmar Presença do RU;
     - **Não entregue.**
 
