@@ -1,0 +1,2 @@
+# Sobre o Projeto
+Tendo em vista todos os processos de criação e implementação, pode-se concluir que, houveram dificuldades em manter as _deadlines_ durante o tempo proposto por conta da complexidade de implementação das histórias propostas e o prazo relativamente curto para todos. Mesmo assim, foi uma oportunidade de aplicar os conhecimentos adquiridos nas aulas da disciplina de Engenharia de Software, com bastante aproveitamento no aprendizado.
