@@ -5,3 +5,6 @@ Dado o contexto de pandemia causada pelo Coronavírus (COVID-19), alunos e profe
 O UFU Study propõe a unificação das funções realizadas no aplicativo UFU Mobile, Portal do Estudante, Webmail UFU, Microsoft Teams e Moodle. Visando oferecer para os alunos todas as funções necessárias em apenas uma ferramenta multiplataforma.
 
 O principal foco está em melhorar a UX para que os usuários possam ter maior facilidade de acesso à informações importantes como notas, projetos e datas de entrega. Aliado a isso, a integração entre os emails dos estudantes com o registro acadêmico, visando aplicar as mensagens do email institucional ao aplicativo (tanto desktop quanto mobile).
+
+![ufustudy_letter_round](https://user-images.githubusercontent.com/98713470/184271456-64517b4a-082a-4c8f-b9a2-4a44d220ff62.png)
+
