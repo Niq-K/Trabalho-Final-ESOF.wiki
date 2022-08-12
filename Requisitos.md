@@ -4,21 +4,21 @@ Nessa secção são apresentadas as histórias para o software proposto. Elas se
 Usuário Aluno poderia:
 
 1.  Realizar Login;
-    - **Entregue mas não validada.**
+    - **Entregue e validada.**
 2.  Acessar Horário do Intercampi;
-    - **Entregue mas Não Validada.**
+    - **Entregue e Validada.**
 3.  Acessar Tarefas das Disciplinas;
-    - **Não entregue e não validada.**
+    - **Não entregue.**
 4.  Acessar o Email;
-    - **Não entregue e não validada.**
+    - **Não entregue.**
 5.  Acessar Notas e Faltas;
-    - **Não entregue e não validada.**
+    - **Não entregue.**
 6.  Acessar Calendário Acadêmico;
-    - **Não entregue e não validada.**
+    - **Não entregue.**
 7.  Acessar Cardápio do RU;
-    - **Entregue mas não validada.**
+    - **Entregue e validada.**
 8.  Confirmar Presença do RU;
-    - **Não entregue e não validada.**
+    - **Não entregue.**
 
 ## Sobre os Requisitos
 Das histórias descritas, não apresentam requisitos não funcionais, e os requisitos funcionais são: O Login do aluno, consulta de notas e faltas, entrega e consulta de tarefas de matérias, consulta dos horários do intercampi, acesso e utilização do email, acesso às datas do calendário acadêmico, acesso ao cardápio e confirmação de presença no Restaurante Universitário.
