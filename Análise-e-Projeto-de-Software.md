@@ -11,9 +11,11 @@ Contendo:
 ## Sketches Criadas
 
 ![image](https://user-images.githubusercontent.com/98713470/184276404-49f21822-099f-4314-8767-3cdb375dfc8f.png)
+
 (Figura 2 - Protótipo Tela de Login)
 
 ![image](https://user-images.githubusercontent.com/98713470/184276437-5ba492eb-700b-43cd-843c-4a104672c90e.png)
+
 (Figura 3 - Protótipo Tela de Menu)
 
 Como visto na Figura 2 e 3, no inicio do projeto foram realizadas algumas prototipações de alta fidelidade do projeto para melhorar a UX (experiência do usário), além de auxiliar no scopo do projeto.
