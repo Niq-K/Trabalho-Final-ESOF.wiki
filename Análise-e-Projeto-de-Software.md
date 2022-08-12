@@ -31,7 +31,7 @@ Nessa secção é apresentada algumas propriedades e princípios adotados. Sendo
 (Figura 4 - Exemplo de código da Activity Login)
 
 ## Métricas
-Dados das métricas retiradas do códigos.
+Dados das métricas retiradas do códigos utilizando o plugin Metrics Reloaded do AndroidStudio.
 
 * Métricas de Complexidade das Classes
 
