@@ -25,3 +25,7 @@ Nessa secção é apresentada algumas propriedades e princípios adotados. Sendo
 * Integridade Conceitual;
 * Ocultamento de Informação;
 * Separação das responsabilidades das classes;
+
+![image](https://user-images.githubusercontent.com/98713470/184279069-c19d5f20-19d6-4ff8-8e47-7cb819f1441c.png)
+
+(Figura 4 - Exemplo de código da Activity Login)
