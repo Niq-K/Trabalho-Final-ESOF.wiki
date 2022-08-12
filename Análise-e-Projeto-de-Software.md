@@ -18,7 +18,7 @@ Contendo:
 
 (Figura 3 - Protótipo Tela de Menu)
 
-Como visto na Figura 2 e 3, no inicio do projeto foram realizadas algumas prototipações de alta fidelidade do projeto para melhorar a UX (experiência do usário), além de auxiliar no scopo do projeto.
+No inicio do projeto foram realizadas algumas prototipações do projeto para melhorar a UX (experiência do usário), além de auxiliar no scopo do projeto. Como visto na Figura 2 e 3, foram priorizadas as heurísticas de Nielsen (sendo um conjunto de regras adotadas para o desenvolvimento de um sistema para fornecer melhor UX).
 
 ## Propriedades e princípios de projeto
 Nessa secção é apresentada algumas propriedades e princípios adotados. Sendo as principais:
